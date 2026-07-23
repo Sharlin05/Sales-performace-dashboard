@@ -85,7 +85,6 @@ This project demonstrates data visualization, dashboard design, business analyti
 
 ## 📷 Dashboard Preview
 
-> Add your dashboard screenshot here.
 
 Example:
 
